@@ -1,6 +1,6 @@
 folf-system 1
-signature bf83299623054a1b88d1085c7c6d112f1f8ebe21183af2f6b7ffc37d0060981eb621a066c9ab9d699c6ed610e689d8d38801625c488be9b22170644266a9b007
-system 14
-version 2.3
-kernel 987320 b3fc4eccec54aaf479555333747ce450057f2d3d3baddcbd0c1d5d72f9a3156f
-about File explorer, login screen, UEFI, USB, SATA, NVMe and more drives
+signature e796728e0376a6fd9e8671d9e7b464351bfc9057bf142d622bb0a557c88f48f32ff4a325d8eae6a9a634b56d95a13d2df9049ba5674b0a4f520e63c49aa5ee0a
+system 15
+version 2.4
+kernel 1030664 c3103b96d39d0a539786ba5791c043899152b4d5fdcf56c172c01f1d453996f0
+about Runs Python, top and ps from Linux

@@ -1,6 +1,10 @@
 folf-packages 1
-signature e7fc05b138db54e749b38021e285a4b3da3895a930ae535be395b8234792a56592d99c64b5f1822742831c880547e37ce9311e54c470b910674da7f694426e01
-number 3
+signature ce2be77b0ee5348e1dd2c32c0a30d901bc83033859d1e1e991408fe9cdf1cf69c19d0e0b414271749975eca79409ee50d3aaa0591baff4fff49f9fda0eca5108
+number 4
 package dice 1.0 8520 815f5513637781cdf56a7c935386f914702a3681f17c5ad40006c6ab1cc372d8 Rolls dice
 package snake 1.0 12752 288587d31854f05bdfe3128f36f0b1def5de62451086c6c5f11af5b95a5e47ed Eat apples and grow
 package browser 1.0 28104 404044661f34884a84e941a45171d02e3ca02962243017374da1733266229092 Shows the text of web pages
+package sort 1.0 8584 00d326323986a1cb219cf4b36862e21aaa878f9d0f5afb050ecee8aa15a7d964 Puts lines in order (Folf-OS 1.4 or newer)
+package find 1.0 8584 0bf0bcfc931245bd14f69fa9da078cb4e1fd2858d2e6fccda4c72d7e0e7a9cab Finds lines with a text (1.4 or newer)
+package time 1.0 8568 dcd73f8e05fbd58610cdf4453b7cc5579cd4382cf484b2297d18820efcc2eca6 Times another program (1.4 or newer)
+package chat 1.0 8624 dd291e71f7fb80899e396baaa3f5c4bc6ff07d70a6a7281dcc03b6df1ae47741 Chat with a computer (Folf-OS 1.5 or newer)

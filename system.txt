@@ -1,6 +1,6 @@
 folf-system 1
-signature f75682df336390da2d5b935e979f2ffc83eddcd5ac4bd3061c4eca726639055fa398ef427210feabec75e5a40801f96df13c5315bd225d550dd6e84b5c5a5108
-system 16
-version 2.5
-kernel 1030704 ae0bcf3c1a1e414b9fbfbb0f069b290debc322e0f8410e8bcebbfd04c6ba0082
-about Works better with git and other programs from Debian
+signature 3157a28b1429ccd2f893ee56b89172b1fdea3ca3699417a229d55e3d2044446ab5badd4cfa32edb279fc79df55e5268fd376315d57394550a46298692f7bb80e
+system 17
+version 2.6
+kernel 1030824 b9939332a1c4e6dfa5352f0c12c285a215609b1d73c33715906290e4b134d05a
+about Linux programs have their own folder

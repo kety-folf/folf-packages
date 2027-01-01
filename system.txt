@@ -1,6 +1,6 @@
 folf-system 1
-signature 84d7f7293c89c1cd832e08b77fe46979412ee43566d8b553a4d950ae068cbbc7e711e17b88c9c4bf1e167fb3cafbd24c022b3dba509be1ebe2beef58fc5b7703
-system 6
-version 1.5
-kernel 487864 7251efcddfce5ae725d6f106b96949e7f2406a88dc294fc6151a4767b78f579c
-about Network for programs, full-screen Linux programs, and chmod
+signature bf83299623054a1b88d1085c7c6d112f1f8ebe21183af2f6b7ffc37d0060981eb621a066c9ab9d699c6ed610e689d8d38801625c488be9b22170644266a9b007
+system 14
+version 2.3
+kernel 987320 b3fc4eccec54aaf479555333747ce450057f2d3d3baddcbd0c1d5d72f9a3156f
+about File explorer, login screen, UEFI, USB, SATA, NVMe and more drives

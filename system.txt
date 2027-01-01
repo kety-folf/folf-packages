@@ -1,0 +1,6 @@
+folf-system 1
+signature dd0b8ee77d37c4817af2e2a3a1db23548d799661bcae8f0d018171a3612a2fbc2080d7053b9af018c6c13f13eb496bc0f35ca1fb3ed72e0da660b245f199940b
+system 1
+version 1.0
+kernel 201816 c518faf17f6517ad53645271467f6dfd80c5531ac155aac4ae5a74ee6bf8a2fb
+about First version that can update itself

@@ -1,1 +1,2 @@
 dice 1.0 Rolls dice
+snake 1.0 Eat apples and grow

@@ -1,6 +1,6 @@
 folf-system 1
-signature e796728e0376a6fd9e8671d9e7b464351bfc9057bf142d622bb0a557c88f48f32ff4a325d8eae6a9a634b56d95a13d2df9049ba5674b0a4f520e63c49aa5ee0a
-system 15
-version 2.4
-kernel 1030664 c3103b96d39d0a539786ba5791c043899152b4d5fdcf56c172c01f1d453996f0
-about Runs Python, top and ps from Linux
+signature f75682df336390da2d5b935e979f2ffc83eddcd5ac4bd3061c4eca726639055fa398ef427210feabec75e5a40801f96df13c5315bd225d550dd6e84b5c5a5108
+system 16
+version 2.5
+kernel 1030704 ae0bcf3c1a1e414b9fbfbb0f069b290debc322e0f8410e8bcebbfd04c6ba0082
+about Works better with git and other programs from Debian

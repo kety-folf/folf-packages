@@ -1,6 +1,6 @@
 folf-system 1
-signature dd0b8ee77d37c4817af2e2a3a1db23548d799661bcae8f0d018171a3612a2fbc2080d7053b9af018c6c13f13eb496bc0f35ca1fb3ed72e0da660b245f199940b
-system 1
-version 1.0
-kernel 201816 c518faf17f6517ad53645271467f6dfd80c5531ac155aac4ae5a74ee6bf8a2fb
-about First version that can update itself
+signature 925be20b71e29a31bc9680539d38f8633313e18d0ccebd236501fac7349c37df46efb0481383e262730f854a71da4eefff9d7f64f0f618fb4d1d78a8e5f30604
+system 2
+version 1.1
+kernel 257000 f60e724ad2591c1cb25e7b6badf413f6d044e18c5df652112fa38aad113c877b
+about Windows, sign out, shut down and web access for programs

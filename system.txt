@@ -1,6 +1,6 @@
 folf-system 1
-signature 925be20b71e29a31bc9680539d38f8633313e18d0ccebd236501fac7349c37df46efb0481383e262730f854a71da4eefff9d7f64f0f618fb4d1d78a8e5f30604
-system 2
-version 1.1
-kernel 257000 f60e724ad2591c1cb25e7b6badf413f6d044e18c5df652112fa38aad113c877b
-about Windows, sign out, shut down and web access for programs
+signature 84d7f7293c89c1cd832e08b77fe46979412ee43566d8b553a4d950ae068cbbc7e711e17b88c9c4bf1e167fb3cafbd24c022b3dba509be1ebe2beef58fc5b7703
+system 6
+version 1.5
+kernel 487864 7251efcddfce5ae725d6f106b96949e7f2406a88dc294fc6151a4767b78f579c
+about Network for programs, full-screen Linux programs, and chmod

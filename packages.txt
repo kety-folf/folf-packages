@@ -1,6 +1,6 @@
 folf-packages 1
-signature 4a5ea44eca0f9dc841a20097a4afdfd1f2e536f24042840ce1511d924f38fdce4f5c6e179826a4449116a7a8b6a3aa615065cdf0138fc410d0c4aae59a332200
-number 7
+signature 9b41e5ff043fd867655e83231920459c2ae8dabd9badec0666da8a925e52b1b5e8fb53c5631b96eea9737466222620716f8ea15178fc6aae89c8cad1761f2600
+number 8
 package dice 1.0 8520 815f5513637781cdf56a7c935386f914702a3681f17c5ad40006c6ab1cc372d8 Rolls dice
 package snake 1.0 12752 288587d31854f05bdfe3128f36f0b1def5de62451086c6c5f11af5b95a5e47ed Eat apples and grow
 package browser 1.0 28104 404044661f34884a84e941a45171d02e3ca02962243017374da1733266229092 Shows the text of web pages
@@ -9,4 +9,4 @@ package find 1.0 8584 0bf0bcfc931245bd14f69fa9da078cb4e1fd2858d2e6fccda4c72d7e0e
 package time 1.0 8568 dcd73f8e05fbd58610cdf4453b7cc5579cd4382cf484b2297d18820efcc2eca6 Times another program (1.4 or newer)
 package chat 1.0 8624 dd291e71f7fb80899e396baaa3f5c4bc6ff07d70a6a7281dcc03b6df1ae47741 Chat with a computer (Folf-OS 1.5 or newer)
 package count 1.0 8552 f5f434a5693fc28438ec2b1f1433169618851d4268757d845829494b3144872f Counts lines and words (1.4 or newer)
-package linux 1.1 50472 342031298b728bf74803721411d2806d039a8ebee56562dfca09299dc6eb6df4 Installs programs from Debian (2.6 or newer)
+package linux 1.2 54760 10560593b413fd976c8c48edcc9a757eb41a3ab67b2a8ce252b22a0b89864add Installs programs from Debian (2.6 or newer)

@@ -1,6 +1,6 @@
 folf-system 1
-signature 47f7457df677e587a85bca140df68b46d4bf1ef4d6abccc5c8c55ba111070a78bfab44cd4b19d89ccbbfbcf09bc15c8bd140e975b2c8a7f58be5c18fde078800
-system 26
-version 3.5
-kernel 1467480 2700ffe143c51d0ba898232b347efe4e9dd76c49946edcf615ad9b7be7e19eb8
-about Windows for Linux programs (X11), faster, USB 2.0 sticks fixed
+signature 2b41054ae96838547636aac2c61defe49defe8a86026a7cfa5fb238f2f80f79d30b88e86c2b8a06c20f8a11362ab1dd0ce26d7b883974d708164718759f86702
+system 27
+version 3.6
+kernel 1476704 d64fcccb3f0d43267b6a3c16503bafc8f6d440f4c84b1d452a41a6d3c2e32941
+about AVX, message sockets, and web browsers with JavaScript

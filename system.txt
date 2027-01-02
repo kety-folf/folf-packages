@@ -1,6 +1,6 @@
 folf-system 1
-signature 2b41054ae96838547636aac2c61defe49defe8a86026a7cfa5fb238f2f80f79d30b88e86c2b8a06c20f8a11362ab1dd0ce26d7b883974d708164718759f86702
-system 27
-version 3.6
-kernel 1476704 d64fcccb3f0d43267b6a3c16503bafc8f6d440f4c84b1d452a41a6d3c2e32941
-about AVX, message sockets, and web browsers with JavaScript
+signature 3bdb224d61e6a706b4f8d65970b6e591f5b5a21ec6b8880f5ac691d679ef2a8217f439fb04a450b5432c4e02cea7fb2430a9666fff039254b7aa7b95e66e6502
+system 28
+version 3.7
+kernel 1481536 45157deb3e8b0e1d1cd76555e9352a3522d752b9cd217f89e6717228bfa79adf
+about Programs share memory, so browsers need much less of it

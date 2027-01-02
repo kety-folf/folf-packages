@@ -1,6 +1,6 @@
 folf-system 1
-signature a703fa216086045368ce58abdc6891ca9d6346ab0ead7c15b8efdec142bf80a29c5730b79e820123eaa81fd5e5cba1361a815fa709c220cf0a215552201b3b09
-system 25
-version 3.4
-kernel 1523808 343dc500d920cda7470bfc05013ea0b5c2417592c71e5bbfda937e8dbb49e698
-about Install on Btrfs, and make Btrfs drives in Disks
+signature 47f7457df677e587a85bca140df68b46d4bf1ef4d6abccc5c8c55ba111070a78bfab44cd4b19d89ccbbfbcf09bc15c8bd140e975b2c8a7f58be5c18fde078800
+system 26
+version 3.5
+kernel 1467480 2700ffe143c51d0ba898232b347efe4e9dd76c49946edcf615ad9b7be7e19eb8
+about Windows for Linux programs (X11), faster, USB 2.0 sticks fixed

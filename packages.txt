@@ -1,6 +1,6 @@
 folf-packages 1
-signature 9b41e5ff043fd867655e83231920459c2ae8dabd9badec0666da8a925e52b1b5e8fb53c5631b96eea9737466222620716f8ea15178fc6aae89c8cad1761f2600
-number 8
+signature e8685b74437ea8c659268e4873b3de50d406079334b149d00e2afb04f4f1215cec070c0408c597030c62cec404c4645ec1027570b197fdeca8fcd719313eb90c
+number 9
 package dice 1.0 8520 815f5513637781cdf56a7c935386f914702a3681f17c5ad40006c6ab1cc372d8 Rolls dice
 package snake 1.0 12752 288587d31854f05bdfe3128f36f0b1def5de62451086c6c5f11af5b95a5e47ed Eat apples and grow
 package browser 1.0 28104 404044661f34884a84e941a45171d02e3ca02962243017374da1733266229092 Shows the text of web pages
@@ -10,3 +10,4 @@ package time 1.0 8568 dcd73f8e05fbd58610cdf4453b7cc5579cd4382cf484b2297d18820efc
 package chat 1.0 8624 dd291e71f7fb80899e396baaa3f5c4bc6ff07d70a6a7281dcc03b6df1ae47741 Chat with a computer (Folf-OS 1.5 or newer)
 package count 1.0 8552 f5f434a5693fc28438ec2b1f1433169618851d4268757d845829494b3144872f Counts lines and words (1.4 or newer)
 package linux 1.2 54760 10560593b413fd976c8c48edcc9a757eb41a3ab67b2a8ce252b22a0b89864add Installs programs from Debian (2.6 or newer)
+package fluff 1.0 45576 edbb6e85ebc54b5cdda15e27c18d291110629fe4eb1be81d4c25c4a687caadc9 Chat on a Fluffchat server (2.8 or newer)

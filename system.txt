@@ -1,6 +1,6 @@
 folf-system 1
-signature c33063faae63af8d382212e42b962fdf73b1d965d74f92a365ffd5a2d428b881feb95b4761b2793b199e8bb7703088c2224f5cf3162087f3c037f19e63732405
-system 18
-version 2.7
-kernel 1096264 df17b03fd1306ca680fb461f4bb7e627da8babcb1c8d57bc9c0840925f691f9e
-about Disks program, exFAT installs, files over 4 GB and faster copying
+signature 02602627e95d48fd6eb8f9cf342bb3e6dc683b49a5997fa3273e5c6e42241ab6fb054ef7e8ec9101e91afe539c19cb98860343890cae02380c8c71b3daf58a03
+system 20
+version 2.9
+kernel 1260792 844f20c77a0c8ea315d544d1f9dd2393e85eb29e3e32e57437f9a1ee0146340e
+about More network cards, network settings and IPv6
